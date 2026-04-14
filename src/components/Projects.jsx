@@ -5,14 +5,14 @@ const projetosData = [
     id: 1,
     titulo: 'Meu Portfólio',
     imagem: imgProjeto,
-    url: '#'
+    url: 'https://github.com/mariaparecida2026/meu-portfolio'
   },
   {
     id: 2,
     titulo: 'Meu Portfólio React',
     desc: 'Estiloso e Moderno.',
     imagem: imgProjeto,
-    url: '#'
+    url: 'https://github.com/mariaparecida2026/meu-portfolio-react'
   }
 ];
 
